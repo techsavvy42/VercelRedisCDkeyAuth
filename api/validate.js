@@ -30,7 +30,7 @@ export default async function handler(req, res) {
     // Check if request count exceeds limit
     if (timestamps.length >= 5) {
       return res.status(429).json({
-        error: 'Too many requests. Try loading the game, or trying the cd key again in one minute'
+        error: 'Too many requests. Try the cd key again in one minute'
       });
     }
     

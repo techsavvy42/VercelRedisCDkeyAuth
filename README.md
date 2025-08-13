@@ -1,10 +1,10 @@
 # CD Key Authentication System
 
-This Vercel serverless function validates CD keys using Upstash Redis.
+This Vercel serverless function that validates CD keys using a users uniqueID aswell as Upstash Redis for storage.
 
 ## Setup
-1. Create Upstash Redis database
-2. Set environment variables:
+1. Create Upstash Redis database in vercel control pannel
+2. Set environment variables for the project in vercel in the projects settings:
    - `UPSTASH_REDIS_REST_URL`
    - `UPSTASH_REDIS_REST_TOKEN`
 3. Install dependencies: `npm install`
